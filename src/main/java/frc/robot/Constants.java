@@ -61,8 +61,7 @@ public final class Constants {
    * 42 Chute ToF CANrange (Indexer.CHUTE_TOF_ID)
    * 41 CANrange ToF for hopper top REMOVED
    */
-
-  public static final double DRIVE_CLAMP = 0.75;
+  public static final double DRIVE_CLAMP = 0.3; // tuned down to 0.3 Origionally 0.75
 
   public static final double HUB_TO_CENTER = Units.inchesToMeters(23.5);
 
