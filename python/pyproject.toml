@@ -1,0 +1,21 @@
+#
+# RobotPy configuration for the standalone Python Indexer subsystem rewrite.
+# References:
+#   https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-2/python-setup.html
+#   https://docs.wpilib.org/en/latest/docs/zero-to-robot/step-4/creating-test-drivetrain-program-cpp-java-python.html#create-python-project
+#
+[tool.robotpy]
+
+# Version of robotpy this project depends on (matches 2026 season)
+robotpy_version = "2026.2.2"
+
+# Extra RobotPy components -> equivalent to `pip install robotpy[commands2,sim]`
+components = [
+    "commands2",
+    "sim",
+]
+
+# Vendor packages installed on the roboRIO and synced locally
+requires = [
+    "phoenix6~=26.1",
+]
